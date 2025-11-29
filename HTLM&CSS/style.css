@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --bg-color: #f0f6f0;
+    --accen-color: #5858c2;
+    --base-color: #070707; 
+    --sec-accent-color: #e5939c;
+    --sec-accent-color2: #96404a;
+    --spacing: 1px;
+    --border-radius: 14px;
+    --shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    --shadow2: rgba(0, 0, 0, 0.04) 0px 3px 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--base-color);
+} 
+
+p {
+    font-size: smaller;
+}
+
+h1 {
+    font-family: "Chango", sans-serif;
+    color: var(--accen-color);
+    margin-bottom: 20px;
+}  
+
+h2 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--base-color);
+    padding-bottom: calc(var(--spacing)/2);
+    margin-bottom: var(--spacing);
+    border-bottom: 2px var(--sec-accent-color);
+    margin-top: var(--spacing);
+}
+
+h3 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--base-color);
+    font-size: smaller;
+} 
+
+h4 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--base-color);
+    margin-top: var(--spacing);
+    margin-bottom: 20px;
+} 
+
+h5,h6 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--base-color);
+    margin-top: var(--spacing);
+} 
+
+ul{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+    transition: 0.4s;
+}
+
+a:hover {
+    color: var(--sec-accent-color);
+}
+
+header {
+    padding: var(--spacing);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header > nav > ul {
+    display: flex;
+    gap: 20px;
+} 
+
+section {
+    padding: var(--spacing);
+    margin-bottom: 20px;
+}
+
+section#Necklaces > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing);
+    text-align: left;
+}
+
+section#Necklaces > ul > li{
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+    padding: var(--spacing);
+    border-radius: var(--border-radius);
+}
+
+section#Necklaces img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+section#Bracelets > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing);
+    text-align: left;
+}
+
+section#Bracelets > ul > li{
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+    padding: var(--spacing);
+    border-radius: var(--border-radius);
+}
+
+section#Bracelets img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+section#Contact {
+    text-align: center;
+}
+
+section#Copyright {
+    padding: var(--spacing);
+    text-align: center;
+}
